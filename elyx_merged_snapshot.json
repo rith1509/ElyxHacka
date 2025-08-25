@@ -1,0 +1,543 @@
+{
+  "month_1": [
+    {
+      "id": "1-r3vsdws",
+      "timestamp": "01/03, 8:23 AM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! Hope you're doing well. It's time for the first of our monthly check-ins. Please let us know which date(s) this week work best to talk about your upcoming travel and schedule adjustments. We're open Monday-Thursday at 8:30 am. See you soon!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-bo5ewpw",
+      "timestamp": "01/03, 10:34 PM",
+      "sender": "Rohan Patel (Carla - Nutrition)",
+      "message": "My blood sugar is consistently high after dinner around 11:45 pm. Is that normal? I'm on a CGM and get daily glucose reports but can't see any correlation in the data. Should I be eating something before bed or adjusting my evening meal to an earlier time?",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-6ipcmcr",
+      "timestamp": "01/04, 9:05 AM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! Hope you're doing well. We got your first batch of supplements ready and will have them shipped out in the next 3-5 business days.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-nfj4zg2",
+      "timestamp": "01/04, 12:06 PM",
+      "sender": "Elyx Life (Dr. Warren - Medical)",
+      "message": "Hi Rohan! Please make sure to get a blood test done within the next 7 days. If we don't hear back from you within that time frame, we'll follow up on Thursday at 9 am.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-cam2r6l",
+      "timestamp": "01/05, 8:40 AM",
+      "sender": "Rohan Patel (Carla - Nutrition)",
+      "message": "Thanks for sending me the supplements. Now I just need to know what's going on with my blood sugar! I don't understand why it would be high right after dinner? It's not a snack time or anything. Should I start eating something else before bed?",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-498sdzk",
+      "timestamp": "01/06, 6:03 AM",
+      "sender": "Elyx Life (Carla - Nutrition)",
+      "message": "Hi Rohan! We noticed you had an average glucose spike of 150 this morning at 5:30 am. Are you having a treat before waking up or is it just your body's natural dip? What type of carbs did you have for breakfast?",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-sbrfijq",
+      "timestamp": "01/08, 12:18 PM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "We're getting ready to ship out your meal prep kit on Tuesday afternoon. Just wanted to check in and see if that works for you or if there's an earlier time we can send it! If not, please let us know.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-k5oc7ks",
+      "timestamp": "01/09, 8:20 AM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Good morning Rohan! Please confirm what week you're traveling next. We need to make some travel adjustments in your schedule and we need that information!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-aqxcl7s",
+      "timestamp": "01/10, 12:06 PM",
+      "sender": "Elyx Life (Dr. Warren - Medical)",
+      "message": "Hi Rohan! Please let us know if you have any issues with the blood test. This is a one-time opportunity for you to get tested and make some lifestyle changes before we start this process.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-fpxvl50",
+      "timestamp": "01/11, 8:15 AM",
+      "sender": "Rohan Patel (Neel - Lead)",
+      "message": "Just wanted to check in as it's been a little more than two weeks now since our first call and I've done well, but the last few days have been tough. Had some unexpected stress at work and had to skip both of my workouts this week. What can you do for me?",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-owvgwfk",
+      "timestamp": "01/11, 10:25 AM",
+      "sender": "Elyx Life (Neel - Lead)",
+      "message": "Hi Rohan! Sorry to hear about that. It's normal to miss a workout here or there. Have you thought about what your goals are for the next month? What steps can we take to get back on track?",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-72n9t4a",
+      "timestamp": "01/12, 8:30 AM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! If it works out in the schedule, I'd like to do a quick call with you this Friday at 9 am. Will that work for you? Please let us know if there's another time.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-79aoa6i",
+      "timestamp": "01/12, 5:10 PM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! We've got your meal prep kit on the way and hope you're doing well!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-mmgjn7h",
+      "timestamp": "01/13, 4:50 AM",
+      "sender": "Rohan Patel (Carla - Nutrition)",
+      "message": "My average glucose spike is usually around 100. Today it's around 140-150. It has been that way consistently for the last three days.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-cmllgk2",
+      "timestamp": "01/14, 7:21 PM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! Just a reminder about our call today at 9 am. See you then!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-5ks9o0u",
+      "timestamp": "01/15, 5:30 PM",
+      "sender": "Rohan Patel (Carla - Nutrition)",
+      "message": "Thanks Carla! I've been in the gym pretty much every day and haven't eaten any breakfast or snacks that aren't part of my meal prep kit. So it's definitely from my diet.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-x9sfrav",
+      "timestamp": "01/16, 4:42 PM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! How was your call with Rachel? Is there anything we should follow up on?",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-cimmes2",
+      "timestamp": "01/17, 10:55 AM",
+      "sender": "Elyx Life (Carla - Nutrition)",
+      "message": "Hi Rohan! You're average glucose spikes are slightly higher than normal. We've got some advice for you in this week's health tip that might be helpful. Also, did you know we've added a new recipe to our meal prep kit? It is a great source of protein and healthy fats.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-t2htdy9",
+      "timestamp": "01/18, 12:17 PM",
+      "sender": "Elyx Life (Dr. Warren - Medical)",
+      "message": "Hi Rohan! Just an update as well - we're getting your blood test results in the next two days. We'll follow up with you on Thursday if we don't hear from you before then!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-6oo6xvm",
+      "timestamp": "01/19, 4:04 AM",
+      "sender": "Rohan Patel (Carla - Nutrition)",
+      "message": "Thanks Carla! I just had a big meal about an hour ago and my spike is currently at 120-130.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-rztisek",
+      "timestamp": "01/20, 10:45 AM",
+      "sender": "Elyx Life (Dr. Warren - Medical)",
+      "message": "Hi Rohan! We've received the blood test results from your doctor. Your blood pressure was high for two days in a row. Please check with him about why this might be happening and what you should do to address it.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-xa1zu23",
+      "timestamp": "01/21, 8:17 AM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! I'll put together your weekly travel schedule. Let me know if you're traveling any other weeks or just the one that was previously mentioned. Thanks!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-7haigei",
+      "timestamp": "01/22, 9:30 AM",
+      "sender": "Rohan Patel (Carla - Nutrition)",
+      "message": "Sorry to hear about my blood pressure. Thanks for looking into that. What is the normal range of average glucose spikes and how do I know if it's high or low? Thanks.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-4ix755e",
+      "timestamp": "01/23, 10:15 AM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! I'll send you the travel schedule and an updated calendar soon. Please confirm that this looks good to you. It will be on your calendar by 9 am tomorrow at the latest. Thanks for being patient!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-vcrsx1i",
+      "timestamp": "01/25, 4:55 AM",
+      "sender": "Elyx Life (Carla - Nutrition)",
+      "message": "Hi Rohan! I would recommend checking in with a doctor if you have high blood pressure. That's not something that can just be done on your own and should be addressed by someone qualified. If they say it's fine to proceed as normal then sure, but if they tell you to make some lifestyle changes or take medication, then that will determine how the Elyx program can help you.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-4yqk8m4",
+      "timestamp": "01/25, 10:05 PM",
+      "sender": "Elyx Life (Carla - Nutrition)",
+      "message": "Hi Rohan! Please be advised that we're doing a health tip this week about blood sugar spikes after dinner. Let us know if it would be helpful for you to get the link via email or text message. We can send both!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-wtarydv",
+      "timestamp": "01/26, 9:20 AM",
+      "sender": "Elyx Life (Ruby - Concierge)",
+      "message": "Hi Rohan! Just a friendly reminder that we will be going over your progress and adjusting your schedule this week. If there's anything specific you'd like us to focus on during our call on Friday, please let me know by the end of Thursday!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-h4wavk7",
+      "timestamp": "01/26, 10:05 AM",
+      "sender": "Elyx Life (Dr. Warren - Medical)",
+      "message": "Hi Rohan! The blood test was sent in on Wednesday morning and should be in by Monday at the latest.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-f56ep56",
+      "timestamp": "01/28, 5:08 PM",
+      "sender": "Rohan Patel (Neel - Lead)",
+      "message": "Sorry for missing your call yesterday but I had a family emergency that came up last minute. It's been a tough few days so far this week. How do you suggest we get things back on track? My goal was to start getting in a workout every 3-4 days and if I can't find time, then just to go for a walk each day. But it's hard because work has been crazy busy.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-lnp7ezp",
+      "timestamp": "01/29, 8:47 AM",
+      "sender": "Elyx Life (Advik - Performance)",
+      "message": "Your average daily HR is high as well this week which is causing low recovery levels. Try to get some extra sleep this weekend and avoid exercise for the rest of today and tomorrow. We'll recheck it over the weekend. See you in a few days!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-8lgfwgb",
+      "timestamp": "01/30, 9:11 PM",
+      "sender": "Rohan Patel (Neel - Lead)",
+      "message": "Thanks Advik. I can't afford to be out that much as I've got family commitments as well. Is there anything we can do to keep me on track? I haven't been able to get in a workout since last Thursday.",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "1-e8qw8yk",
+      "timestamp": "01/31, 5:34 AM",
+      "sender": "Rohan Patel (Carla - Nutrition)",
+      "message": "It sounds like you're getting most of your carbohydrates from the meal prep kit, but not all. Try some veggies or fruit for snacks and see if that helps. If not, let's discuss further!",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "gen-1755278543021",
+      "timestamp": "2025-08-15T17:22:23.021Z",
+      "sender": "Sample Sender",
+      "message": "Generated message on Generated Event",
+      "month": 1,
+      "event_id": null
+    },
+    {
+      "id": "gen-1755278543563",
+      "timestamp": "2025-08-15T17:22:23.563Z",
+      "sender": "Sample Sender",
+      "message": "Generated message on Generated Event",
+      "month": 1,
+      "event_id": null
+    }
+  ],
+  "month_2": [
+    {
+      "id": "2-egekqmg",
+      "timestamp": "02/04/25, 9:30 AM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hey Rohan! How's your meal planning going? Have you been tracking your meals in our app this month? Any questions or concerns about your diet?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-sooj98h",
+      "timestamp": "02/10/25, 8:45 PM",
+      "sender": "Ruby  (Concierge)",
+      "message": "Hi there, I noticed that the next week is looking pretty packed for travel. Could we pick a day to catch up early this week before you head out? How does Wednesday sound to you?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-xynf97a",
+      "timestamp": "02/13/25, 12:30 AM",
+      "sender": "Neel  (Lead)",
+      "message": "Hey Rohan! We've reviewed your progress from last month and I'm concerned that your exercise schedule only shows 3.5 hours logged so far. The goal was for 5 hours of health effort per week. It's a long way to go until our next check-in at the end of this month. Let me know what adjustments we should make. Looking forward to catching up!",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-ctt8ips",
+      "timestamp": "02/14/25, 9:30 AM",
+      "sender": "Carla  (Nutrition)",
+      "message": "You've got 5 hours logged so far this week! Keep it up.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-cchlx4u",
+      "timestamp": "02/17/25, 1:45 PM",
+      "sender": "Ruby  (Concierge)",
+      "message": "Hey Rohan. I saw that your blood work for the month of January is showing high BP readings. Have you talked to Dr. Warren about these numbers? He's ready if you are!",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-ceqjh3a",
+      "timestamp": "02/18/25, 11:15 AM",
+      "sender": "Carla  (Nutrition)",
+      "message": "What does your breakfast consist of every day? Are you using a protein shake or bar and what type of carbs do you have for lunch?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-a7z1xln",
+      "timestamp": "02/20/25, 10:30 PM",
+      "sender": "Rohan (Member)",
+      "message": "Why is my glucose high post-oatmeal? I always eat it with fruit. Should I be eating something before bed?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-y874x0q",
+      "timestamp": "02/21/25, 5:00 AM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan, I see that your CGM data suggests you're having a pretty consistent spike in the evening around 11:30 pm. Have you tried adjusting what you do after dinner to see if it helps?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-zwk5mi4",
+      "timestamp": "02/21/25, 9:15 PM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan, I had a question about your supplements. Are you on track with your current dose of Magnesium and Vitamin D? What are you taking?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-lviiumr",
+      "timestamp": "02/22/25, 8:30 AM",
+      "sender": "Ruby  (Concierge)",
+      "message": "Hi there! We're open Monday-Thursday from 9 am-10 am if you need anything before you head out for travel. Let me know how I can help.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-7u62pw4",
+      "timestamp": "02/23/25, 5:15 PM",
+      "sender": "Rohan (Member)",
+      "message": "What should I do? Should I take extra magnesium and vitamin d during the time I'm in Tokyo?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-n911465",
+      "timestamp": "02/24/25, 9:45 AM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi there! Your blood sugar spike is probably related to what you're eating before bed. If your diet hasn't changed but your sleep has, that could also be the cause of it. Maybe take some magnesium and vitamin d with water and see if it helps.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-jv8zbpf",
+      "timestamp": "02/25/25, 8:00 PM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan! Have you had a chance to review the glucose spikes? Are there any correlations?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-lx6t4cj",
+      "timestamp": "02/26/25, 10:30 AM",
+      "sender": "Ruby  (Concierge)",
+      "message": "Hey! Just wanted to check in and make sure that we're not missing anything. How was your blood work today? We don't have a time frame for you to get it done because this is the first month of our program and I know things can be a bit hectic. Let me know if there's any way we can help.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-2zzj1to",
+      "timestamp": "02/27/25, 9:45 PM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan! How much exercise did you do last week? Should it have been more?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-5x4eutc",
+      "timestamp": "03/01/25, 12:30 AM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan, just wanted to see how your blood work came out. Do I need to reach out to Dr. Warren for you about these numbers or will you be reaching out to him about the high BP?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-5yu996i",
+      "timestamp": "03/03/25, 11:10 PM",
+      "sender": "Neel  (Lead)",
+      "message": "Hey Rohan! We noticed that in this past week your exercise schedule shows only a little over an hour logged. Your goal is for 5 hours of health effort per week and we're 1 week in to the new month. How can I help you make sure you're hitting your target?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-c6u3iyv",
+      "timestamp": "03/04/25, 8:30 AM",
+      "sender": "Ruby  (Concierge)",
+      "message": "Hi there! Hope your trip was well. Just wanted to check if everything went smoothly and that the time change isn't making it tough for you.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-f84df1b",
+      "timestamp": "03/05/25, 5:10 PM",
+      "sender": "Advik  (Elyx Performance)",
+      "message": "Your whoop shows poor recovery(24%). Avoid exercise today.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-ojr5xb0",
+      "timestamp": "03/09/25, 12:00 AM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan. How much sleep are you getting each night?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-835tsnj",
+      "timestamp": "03/14/25, 6:15 PM",
+      "sender": "Ruby  (Concierge)",
+      "message": "Hey! I noticed that our blood work is due soon. Do we have a time frame for you to get it done or should we be reaching out to Dr. Warren about this? We don't want your appointment to be a surprise at the end of March.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-paddqte",
+      "timestamp": "03/15/25, 8:30 AM",
+      "sender": "Neel (Lead)",
+      "message": "Hi Rohan! Just wanted to check in and see how things are going. The first two weeks have been great. Looking forward to hearing from you for our next monthly call.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-kzhhxu7",
+      "timestamp": "03/17/25, 6:00 PM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi there! How's your meal planning going this week? Are you using the app to track what you're eating?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-72zqqvg",
+      "timestamp": "03/18/25, 7:45 AM",
+      "sender": "Ruby  (Concierge)",
+      "message": "Hey Rohan. I noticed that you haven't scheduled any doctor appointments for blood work yet. Do we have a time frame in place for when we need this done? If not let me know and I can try to help with a reminder for you.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-rvqagg7",
+      "timestamp": "03/18/25, 4:30 PM",
+      "sender": "Carla (Nutrition)",
+      "message": "Hi Rohan! Have your CGM reports come out recently?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-v91bbwm",
+      "timestamp": "03/20/25, 8:00 PM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi there! I've got some questions about your diet. How many meals do you eat in a day? Do you keep all of them logged? What's the majority of your carbs at lunch?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-pdd6tt3",
+      "timestamp": "03/23/25, 5:15 PM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan! What is your typical breakfast looking like these days? Are you using protein shakes or bars and what type of carbs are you eating?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-onkry7z",
+      "timestamp": "03/24/25, 9:30 AM",
+      "sender": "Ruby (Concierge)",
+      "message": "Hi there! We were hoping to catch up earlier this week but missed you. How was the trip to Tokyo?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-p3ynhai",
+      "timestamp": "03/25/25, 5:15 PM",
+      "sender": "Carla  (Nutrition)",
+      "message": "Hi Rohan! I'm so glad to hear that your trip went well. If you have some time today can we discuss what you're doing for travel in April? We don't want any scheduling conflicts.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-hvpjlt8",
+      "timestamp": "03/26/25, 6:30 AM",
+      "sender": "Neel (Lead)",
+      "message": "Hey Rohan! How's the sleep been? Do you feel like you've had a consistent number of hours each night?",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "2-2a9btaf",
+      "timestamp": "03/28/25, 9:15 PM",
+      "sender": "Carla (Nutrition)",
+      "message": "Hi Rohan. When is your blood work scheduled to be done? We need it by the end of this month.",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "gen-1755278543740",
+      "timestamp": "2025-08-15T17:22:23.740Z",
+      "sender": "Sample Sender",
+      "message": "Generated message on Generated Event",
+      "month": 2,
+      "event_id": null
+    },
+    {
+      "id": "gen-1755278543917",
+      "timestamp": "2025-08-15T17:22:23.917Z",
+      "sender": "Sample Sender",
+      "message": "Generated message on Generated Event",
+      "month": 2,
+      "event_id": null
+    }
+  ],
+  "other": []
+}
